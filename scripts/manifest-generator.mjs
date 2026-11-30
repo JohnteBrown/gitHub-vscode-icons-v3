@@ -4,7 +4,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const manifestDirectory = path.join(root, 'conf', 'manifests');
+const manifestDirectory = path.join(root, 'extension', 'jsonnet');
 const manifestFiles = {
   chromium: 'chromium.jsonnet',
   edge: 'edge.jsonnet',
