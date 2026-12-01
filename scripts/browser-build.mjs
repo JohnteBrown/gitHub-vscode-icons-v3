@@ -1,7 +1,7 @@
 import { cp, mkdir, readFile, readdir, rename, rm, stat } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import buildModule from './build.cjs';
+import buildModule from './swc.cjs';
 import { generateManifest } from './manifest-generator.mjs';
 import { transformSource } from './source-transformer.mjs';
 
