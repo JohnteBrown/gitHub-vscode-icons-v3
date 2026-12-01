@@ -1,3 +1,7 @@
+// Script for selecting and zipping files from the extension directory.
+// This simply makes it easier to distribute the extension until it can
+// be published to the respective browser stores.
+
 import yazl from 'yazl';
 import { createWriteStream } from 'node:fs';
 import { mkdir, readdir, rm, stat } from 'node:fs/promises';
