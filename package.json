@@ -13,6 +13,7 @@
     "build:chromium": "jake build:chromium",
     "build:edge": "jake build:edge",
     "build:firefox": "jake build:firefox",
+    "package:release": "node scripts/zip-selection.mjs",
     "lint": "jake lint",
     "lint:fix": "jake lintFix",
     "verify": "jake verify",
@@ -23,7 +24,8 @@
     "@swc/core": "^1.16.22",
     "awkjs": "^0.0.3",
     "jake": "^13.0.3",
-    "oxlint": "^1.89.0"
+    "oxlint": "^1.89.0",
+    "yazl": "^3.3.1"
   },
   "dependencies": {
     "fastdom": "^1.0.11",
