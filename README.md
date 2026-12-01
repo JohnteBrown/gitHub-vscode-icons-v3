@@ -1,4 +1,4 @@
-# GitHub VS Code Icons
+# GitHub VSCode Icons v3
 
 A Manifest V3 browser extension that replaces githubs default icons with some snazzy vscode file and folder icons, with support for other sites ofc.
 
