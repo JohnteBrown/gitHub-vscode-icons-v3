@@ -23,8 +23,11 @@ jobs:
           node-version: 22
           cache: npm
 
+      - name: remove broken lockfile # contains nubjs since I use it on my system, will fix eventually.
+        run: rm package-lock.json
+
       - name: Install dependencies
-        run: npm ci
+        run: npm install
 
       - name: Build all browser extensions
         run: npm run build
