@@ -18,13 +18,6 @@ Install dependencies:
 npm install
 ```
 
-The Firefox add-on ID defaults to `github-icons@example.org`. Override it before building if you have a different ID for signing:
-
-```powershell
-$env:GECKO_EXTENSION_ID = "your-addon@example.org"
-npm run build:firefox
-```
-
 The Firefox manifest declares `data_collection_permissions.required` as `["none"]`; the current extension does not transmit collected data outside the browser.
 
 ## Build tasks (because I forgot to add a list task)
