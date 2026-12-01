@@ -2,6 +2,10 @@
 
 A Manifest V3 browser extension that replaces githubs default icons with some snazzy vscode file and folder icons, with support for other sites ofc.
 
+## Installing
+
+I am working on getting the extension published to the respective storefronts, for now you will have to refer to the instructions for [manually installing](docs/MANUALLY_INSTALLING.md) ❤️
+
 ## Requirements
 
 - Node.js 20 or newer
