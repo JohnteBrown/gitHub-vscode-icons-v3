@@ -11,7 +11,7 @@ local hostMatches = [
   manifest_version: 3,
   name: 'GitHub VS Code Icons',
   description: 'Show VS Code icons for files and folders on supported code-hosting websites.',
-  version: '2.0.3',
+  version: '3.0.1',
   action: {
     default_title: 'GitHub VS Code Icons',
     default_icon: {
