@@ -1,6 +1,6 @@
 {
   "name": "github-icons",
-  "version": "0.0.1",
+  "version": "3.0.1",
   "private": true,
   "description": "VS Code icons for popular code-hosting websites",
   "type": "commonjs",
