@@ -27,13 +27,7 @@ npm run build:firefox
 
 The Firefox manifest declares `data_collection_permissions.required` as `["none"]`; the current extension does not transmit collected data outside the browser.
 
-## Load an unpacked build
-
-- Chromium: open `chrome://extensions`, enable Developer mode, select **Load unpacked**, and choose `dist/Chromium/`.
-- Microsoft Edge: open `edge://extensions`, enable Developer mode, select **Load unpacked**, and choose `dist/Edge/`.
-- Firefox: open `about:debugging#/runtime/this-firefox`, choose **Load Temporary Add-on**, and select `dist/Firefox/manifest.json`.
-
-## Build tasks
+## Build tasks (because I forgot to add a list task)
 
 Jake is the primary task runner (old ik.). Build all browser packages or a single target:
 
