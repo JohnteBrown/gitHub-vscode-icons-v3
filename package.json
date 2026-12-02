@@ -16,14 +16,18 @@
     "package:release": "node scripts/zip-selection.mjs",
     "lint": "jake lint",
     "lint:fix": "jake lintFix",
+    "test": "jake test",
+    "test:coverage": "jake test:coverage",
     "verify": "jake verify",
     "start": "jake"
   },
   "devDependencies": {
     "@hanazuki/node-jsonnet": "^3.4.1",
     "@swc/core": "^1.16.22",
+    "@swc/jest": "^0.2.39",
     "awkjs": "^0.0.3",
     "jake": "^13.0.3",
+    "jest": "^30.5.2",
     "oxlint": "^1.89.0",
     "yazl": "^3.3.1"
   },
