@@ -1,4 +1,4 @@
-// Script for selecting and zipping files from the extension directory.
+// Script for selecting and zipping files from the dist directory.
 // This simply makes it easier to distribute the extension until it can
 // be published to the respective browser stores.
 
