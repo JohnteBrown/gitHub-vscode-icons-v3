@@ -1,2 +1,2 @@
-extension/awk/*.awk linguist-detectable=true
-extension/jsonnet/*.jsonnet linguist-detectable=true
+metadata/awk/*.awk linguist-detectable=true
+metadata/jsonnet/*.jsonnet linguist-detectable=true
