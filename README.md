@@ -1,6 +1,8 @@
 <p align="center">
 <img src="assets/20261201_210335_icon128.png" alt="Icon" width="60">
 </p>
+
+[![codecov](https://codecov.io/gh/JohnteBrown/gitHub-vscode-icons-v3/graph/badge.svg?token=DKKFDDI7CA)](https://codecov.io/gh/JohnteBrown/gitHub-vscode-icons-v3)
 # GitHub VSCode Icons v3
 
 A Manifest V3 browser extension that replaces githubs default icons with some snazzy vscode file and folder icons, with support for other sites ofc.
