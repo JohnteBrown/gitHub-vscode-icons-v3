@@ -1,3 +1,6 @@
+<p align="center">
+<img src="assets/20261201_210335_icon128.png" alt="Icon" width="60">
+</p>
 # GitHub VSCode Icons v3
 
 A Manifest V3 browser extension that replaces githubs default icons with some snazzy vscode file and folder icons, with support for other sites ofc.
@@ -16,13 +19,6 @@ Install dependencies:
 
 ```sh
 npm install
-```
-
-The Firefox add-on ID defaults to `github-icons@example.org`. Override it before building if you have a different ID for signing:
-
-```powershell
-$env:GECKO_EXTENSION_ID = "your-addon@example.org"
-npm run build:firefox
 ```
 
 The Firefox manifest declares `data_collection_permissions.required` as `["none"]`; the current extension does not transmit collected data outside the browser.
