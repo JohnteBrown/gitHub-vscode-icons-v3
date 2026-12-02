@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url';
 const require = createRequire(import.meta.url);
 const { awkjs } = require('awkjs');
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const manifestDirectory = path.join(root, 'extension', 'awk');
+const manifestDirectory = path.join(root, 'metadata', 'awk');
 
 const awkFiles = {
   chromium: 'chromium.awk',
