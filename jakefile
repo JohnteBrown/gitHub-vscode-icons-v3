@@ -27,12 +27,33 @@ task('clean', () => {
 
 desc('Lint project source');
 task('lint', () => {
-  runNode(path.join(root, 'node_modules', 'oxlint', 'bin', 'oxlint'), ['src', 'scripts', 'jakefile']);
+  runNode(path.join(root, 'node_modules', 'oxlint', 'bin', 'oxlint'), ['src', 'scripts', 'tests', 'jakefile', 'jest.config.cjs']);
 });
 
 desc('Lint and apply safe fixes');
 task('lintFix', () => {
-  runNode(path.join(root, 'node_modules', 'oxlint', 'bin', 'oxlint'), ['--fix', 'src', 'scripts', 'jakefile']);
+  runNode(path.join(root, 'node_modules', 'oxlint', 'bin', 'oxlint'), ['--fix', 'src', 'scripts', 'tests', 'jakefile', 'jest.config.cjs']);
+});
+
+desc('Run Jest unit tests');
+task('test', () => {
+  runNode(path.join(root, 'node_modules', 'jest', 'bin', 'jest.js'), [
+    '--config',
+    path.join(root, 'jest.config.cjs'),
+    '--runInBand',
+  ]);
+});
+
+namespace('test', () => {
+  desc('Run Jest unit tests and collect LCOV coverage');
+  task('coverage', () => {
+    runNode(path.join(root, 'node_modules', 'jest', 'bin', 'jest.js'), [
+      '--config',
+      path.join(root, 'jest.config.cjs'),
+      '--runInBand',
+      '--coverage',
+    ]);
+  });
 });
 
 desc('Build the browser extension');
@@ -49,7 +70,7 @@ namespace('build', () => {
   }
 });
 
-desc('Verify lint and all browser distributions');
-task('verify', ['lint', 'build']);
+desc('Verify lint, tests, and all browser distributions');
+task('verify', ['lint', 'test', 'build']);
 
 task('default', ['verify']);
