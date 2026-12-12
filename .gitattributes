@@ -1,2 +1,3 @@
 metadata/awk/*.awk linguist-detectable=true
 metadata/jsonnet/*.jsonnet linguist-detectable=true
+jakefile linguist-language=JavaScript
