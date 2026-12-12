@@ -35,6 +35,9 @@ npm run build:chromium
 npm run build:edge
 npm run build:firefox
 npm run lint
+npm run lint:fix
 npm run verify
 npm run clean
+npm run test
+npm run test:coverage
 ```
